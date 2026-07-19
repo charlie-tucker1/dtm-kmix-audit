@@ -1,0 +1,88 @@
+[train] DTM constructed in 9.9s
+Configuration:
+{ 'cp': { 'adaptive_cp': True,
+          'adaptive_threshold': 0.016,
+          'correlation_penalty': (0.0,),
+          'cp_min': 0.001},
+  'data': { 'dataset_name': 'fashion_mnist',
+            'pixel_threshold_for_single_trials': 0.1,
+            'target_classes': (0, 1, 2, 3, 4, 5, 6, 7, 8, 9)},
+  'diffusion_rates': {'image_rate': 0.9, 'label_rate': 0.2},
+  'diffusion_schedule': { 'diffusion_offset': 0.15,
+                          'kind': 'log',
+                          'num_diffusion_steps': 4},
+  'exp': { 'animated_images_per_digit': 2,
+           'compute_autocorr': True,
+           'descriptor': 'fmnist_dtm4_acp_grid60_f1',
+           'drawn_images_per_digit': 4,
+           'generate_gif': True,
+           'graph_seeds': (1, 2, 3, 4),
+           'n_cores': 1,
+           'seed': 1,
+           'steps_per_sample_in_gif': 10},
+  'generation': { 'fid_images_per_digit': 512,
+                  'generation_beta_end': 1.2,
+                  'generation_beta_start': 0.8,
+                  'steps_warmup': 800},
+  'graph': { 'base_graph_manager': 'poisson_binomial_ising_graph_manager',
+             'graph_preset_architecture': 6012,
+             'grayscale_levels': 1,
+             'num_label_spots': 10,
+             'torus': True},
+  'optim': { 'alpha_cosine_decay': 0.2,
+             'b2_adam': 0.999,
+             'momentum': 0.9,
+             'n_epochs_for_lrd': 20,
+             'step_learning_rates': (0.022,)},
+  'sampling': { 'batch_size': 400,
+                'n_samples': 50,
+                'steps_per_sample': 8,
+                'steps_warmup': 400,
+                'training_beta': 1.0},
+  'wd': {'adaptive_wd': False, 'wd_min': 0.001, 'weight_decay': (0.0,)}}
+autocorrelations at epoch 0: step 0: 0.0 step 1: 0.0 step 2: 0.0 step 3: 0.0002664966741576791 
+Time to compute autocorrelations: 62.7s
+Downloading: "https://www.dropbox.com/s/xt6zvlvt22dcwck/inception_v3_weights_fid.pickle" to /tmp/jax_fid/inception_v3_weights_fid.pickle
+  0%|          | 0.00/95.6M [00:00<?, ?iB/s]  0%|          | 115k/95.6M [00:00<01:28, 1.08MiB/s]  1%|          | 853k/95.6M [00:00<00:20, 4.68MiB/s]  5%|▌         | 4.82M/95.6M [00:00<00:04, 20.4MiB/s] 10%|█         | 9.74M/95.6M [00:00<00:02, 31.7MiB/s] 15%|█▌        | 14.7M/95.6M [00:00<00:02, 38.0MiB/s] 20%|██        | 19.6M/95.6M [00:00<00:01, 41.7MiB/s] 26%|██▌       | 24.5M/95.6M [00:00<00:01, 44.1MiB/s] 31%|███       | 29.4M/95.6M [00:00<00:01, 45.8MiB/s] 36%|███▌      | 34.4M/95.6M [00:00<00:01, 46.9MiB/s] 41%|████      | 39.3M/95.6M [00:01<00:01, 47.6MiB/s] 46%|████▋     | 44.2M/95.6M [00:01<00:01, 48.1MiB/s] 51%|█████▏    | 49.2M/95.6M [00:01<00:00, 48.5MiB/s] 57%|█████▋    | 54.1M/95.6M [00:01<00:00, 48.7MiB/s] 62%|██████▏   | 59.0M/95.6M [00:01<00:00, 48.9MiB/s] 67%|██████▋   | 63.9M/95.6M [00:01<00:00, 49.0MiB/s] 72%|███████▏  | 68.9M/95.6M [00:01<00:00, 49.1MiB/s] 77%|███████▋  | 73.8M/95.6M [00:01<00:00, 49.0MiB/s] 82%|████████▏ | 78.7M/95.6M [00:01<00:00, 48.6MiB/s] 87%|████████▋ | 83.5M/95.6M [00:01<00:00, 48.3MiB/s] 92%|█████████▏| 88.4M/95.6M [00:02<00:00, 48.1MiB/s] 98%|█████████▊| 93.3M/95.6M [00:02<00:00, 48.4MiB/s]100%|██████████| 95.6M/95.6M [00:02<00:00, 44.2MiB/s]
+E0711 12:55:42.989039   10666 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0711 12:55:43.546674   10654 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0711 12:55:43.890565   10654 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+Time to generate gifs: 31.1s
+Epoch 0 free FID: 311.44 (best: 311.44) clamped FID: 311.82 (best: 311.82)
+Time to evaluate epoch 0: 178.7
+Time to train epoch 1: 518.6s
+autocorrelations at epoch 1: step 0: 0.0026537873782217503 step 1: 0.0 step 2: 0.0038410325068980455 step 3: 0.05303622782230377 
+Time to compute autocorrelations: 58.7s
+correlation penalties: step 0: 0.0 step 1: 0.0 step 2: 0.0 step 3: 0.001500000013038516 
+Time to generate gifs: 29.6s
+Epoch 1 free FID: 80.48 (best: 80.48) clamped FID: 45.87 (best: 45.87)
+Time to evaluate epoch 1: 145.5
+Time to train epoch 2: 513.8s
+autocorrelations at epoch 2: step 0: 0.012678863480687141 step 1: 0.0 step 2: 0.003388440003618598 step 3: 0.06577324867248535 
+Time to compute autocorrelations: 59.0s
+correlation penalties: step 0: 0.0 step 1: 0.0 step 2: 0.0 step 3: 0.0022499999031424522 
+Time to generate gifs: 30.0s
+Epoch 2 free FID: 37.44 (best: 37.44) clamped FID: 35.60 (best: 35.60)
+Time to evaluate epoch 2: 182.9
+Time to train epoch 3: 2970.5s
+autocorrelations at epoch 3: step 0: 0.0011965250596404076 step 1: 0.0056411330588161945 step 2: 0.034862130880355835 step 3: 0.03683317452669144 
+Time to compute autocorrelations: 59.3s
+correlation penalties: step 0: 0.0 step 1: 0.0 step 2: 0.001500000013038516 step 3: 0.002137499861419201 
+Time to generate gifs: 29.8s
+Epoch 3 free FID: 49.47 (best: 37.44) clamped FID: 33.08 (best: 33.08)
+Time to evaluate epoch 3: 155.1
+Time to train epoch 4: 512.2s
+autocorrelations at epoch 4: step 0: 0.009845134802162647 step 1: 0.007021293509751558 step 2: 0.08789884299039841 step 3: 0.0746942088007927 
+Time to compute autocorrelations: 59.6s
+correlation penalties: step 0: 0.0 step 1: 0.0 step 2: 0.0022499999031424522 step 3: 0.0032062497921288013 
+Time to generate gifs: 29.7s
+Epoch 4 free FID: 40.52 (best: 37.44) clamped FID: 29.68 (best: 29.68)
+Time to evaluate epoch 4: 163.2
+Time to train epoch 5: 651.0s
+autocorrelations at epoch 5: step 0: 0.011562221683561802 step 1: 0.014398359693586826 step 2: 0.11791104823350906 step 3: 0.07255148142576218 
+Time to compute autocorrelations: 59.2s
+correlation penalties: step 0: 0.0 step 1: 0.0 step 2: 0.0033749998547136784 step 3: 0.003045937279239297 
+Time to generate gifs: 29.7s
+Epoch 5 free FID: 32.92 (best: 32.92) clamped FID: 29.13 (best: 29.13)
+Time to evaluate epoch 5: 179.3
+Time to train epoch 6: 648.3s

@@ -1,0 +1,13 @@
+# environment / large / regenerable
+.venv/
+vendor/
+datasets/
+model_logging_and_saving/
+__pycache__/
+*.pyc
+*.npy
+.pytest_cache/
+nohup.out
+dtm/logs/powerlog.pid
+dtm/logs/*.csv
+dtm/*_metrics.csv

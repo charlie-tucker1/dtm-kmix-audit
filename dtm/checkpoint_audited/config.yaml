@@ -1,0 +1,70 @@
+cp:
+  adaptive_cp: true
+  adaptive_threshold: 0.016
+  correlation_penalty:
+  - 0.0
+  cp_min: 0.001
+data:
+  dataset_name: fashion_mnist
+  pixel_threshold_for_single_trials: 0.1
+  target_classes:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+diffusion_rates:
+  image_rate: 0.9
+  label_rate: 0.2
+diffusion_schedule:
+  diffusion_offset: 0.15
+  kind: log
+  num_diffusion_steps: 4
+exp:
+  animated_images_per_digit: 2
+  compute_autocorr: true
+  descriptor: fmnist_dtm4_acp_grid60_f1
+  drawn_images_per_digit: 4
+  generate_gif: true
+  graph_seeds:
+  - 1
+  - 2
+  - 3
+  - 4
+  n_cores: 1
+  seed: 1
+  steps_per_sample_in_gif: 10
+generation:
+  fid_images_per_digit: 512
+  generation_beta_end: 1.2
+  generation_beta_start: 0.8
+  steps_warmup: 800
+graph:
+  base_graph_manager: poisson_binomial_ising_graph_manager
+  graph_preset_architecture: 6012
+  grayscale_levels: 1
+  num_label_spots: 10
+  torus: true
+optim:
+  alpha_cosine_decay: 0.2
+  b2_adam: 0.999
+  momentum: 0.9
+  n_epochs_for_lrd: 20
+  step_learning_rates:
+  - 0.022
+sampling:
+  batch_size: 400
+  n_samples: 50
+  steps_per_sample: 8
+  steps_warmup: 400
+  training_beta: 1.0
+wd:
+  adaptive_wd: false
+  wd_min: 0.001
+  weight_decay:
+  - 0.0

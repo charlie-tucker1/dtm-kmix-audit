@@ -1,0 +1,11 @@
+13:25:07 babysitter started (pause<=30%, resume>=60%)
+13:29:08 PAUSED at 30% (discharging)
+14:08:42 RESUMED at 60% (Charging)
+14:53:47 PAUSED at 30% (discharging)
+11:30:31 babysitter started (pause<=30%, resume>=60%)
+13:46:25 babysitter started (pause<=30%, resume>=60%)
+13:58:11 babysitter started (pause<=30%, resume>=60%)
+14:25:56 babysitter started (pause<=30%, resume>=60%)
+14:31:57 PAUSED at 30% (discharging)
+15:09:30 RESUMED at 60% (Charging)
+16:26:02 training absent 30min; exiting

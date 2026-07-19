@@ -1,0 +1,70 @@
+[resume] seeded correlation_penalty = 0.02
+[resume] loaded epoch 5 from model_logging_and_saving/fmnist_dtm4_acp_grid60_f1_4_step_6012_grid_with_adaptive_cp_20260712-113047/model_saving in 5.7s
+Configuration:
+{ 'cp': { 'adaptive_cp': True,
+          'adaptive_threshold': 0.016,
+          'correlation_penalty': (0.02,),
+          'cp_min': 0.001},
+  'data': { 'dataset_name': 'fashion_mnist',
+            'pixel_threshold_for_single_trials': 0.1,
+            'target_classes': (0, 1, 2, 3, 4, 5, 6, 7, 8, 9)},
+  'diffusion_rates': {'image_rate': 0.9, 'label_rate': 0.2},
+  'diffusion_schedule': { 'diffusion_offset': 0.15,
+                          'kind': 'log',
+                          'num_diffusion_steps': 4},
+  'exp': { 'animated_images_per_digit': 2,
+           'compute_autocorr': True,
+           'descriptor': 'fmnist_dtm4_acp_grid60_f1',
+           'drawn_images_per_digit': 4,
+           'generate_gif': True,
+           'graph_seeds': (1, 2, 3, 4),
+           'n_cores': 1,
+           'seed': 1,
+           'steps_per_sample_in_gif': 10},
+  'generation': { 'fid_images_per_digit': 512,
+                  'generation_beta_end': 1.2,
+                  'generation_beta_start': 0.8,
+                  'steps_warmup': 800},
+  'graph': { 'base_graph_manager': 'poisson_binomial_ising_graph_manager',
+             'graph_preset_architecture': 6012,
+             'grayscale_levels': 1,
+             'num_label_spots': 10,
+             'torus': True},
+  'optim': { 'alpha_cosine_decay': 0.2,
+             'b2_adam': 0.999,
+             'momentum': 0.9,
+             'n_epochs_for_lrd': 20,
+             'step_learning_rates': (0.022,)},
+  'sampling': { 'batch_size': 400,
+                'n_samples': 50,
+                'steps_per_sample': 8,
+                'steps_warmup': 400,
+                'training_beta': 1.0},
+  'wd': {'adaptive_wd': False, 'wd_min': 0.001, 'weight_decay': (0.0,)}}
+autocorrelations at epoch 0: step 0: 0.22291316092014313 step 1: 0.23926445841789246 step 2: 0.14121395349502563 step 3: 0.080300472676754 
+Time to compute autocorrelations: 54.8s
+E0712 13:04:23.355650   35617 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+Time to generate gifs: 16.2s
+Epoch 0 free FID: 31.17 (best: 31.17) clamped FID: 29.15 (best: 29.15)
+Time to evaluate epoch 0: 133.9
+Time to train epoch 1: 508.6s
+autocorrelations at epoch 1: step 0: 0.18261654675006866 step 1: 0.013497721403837204 step 2: 0.02027238719165325 step 3: 0.08903608471155167 
+Time to compute autocorrelations: 47.6s
+correlation penalties: step 0: 0.01899999938905239 step 1: 0.01537443045526743 step 2: 0.01899999938905239 step 3: 0.029999999329447746 
+Time to generate gifs: 13.0s
+Epoch 1 free FID: 44.94 (best: 31.17) clamped FID: 37.81 (best: 29.15)
+Time to evaluate epoch 1: 97.0
+Time to train epoch 2: 811.1s
+autocorrelations at epoch 2: step 0: 0.21062439680099487 step 1: 0.0002592832315713167 step 2: 0.0036361634265631437 step 3: 0.08167622983455658 
+Time to compute autocorrelations: 53.0s
+correlation penalties: step 0: 0.028499998152256012 step 1: 0.009274487383663654 step 2: 0.012263587675988674 step 3: 0.028499998152256012 
+Time to generate gifs: 13.3s
+Epoch 2 free FID: 38.74 (best: 31.17) clamped FID: 37.99 (best: 29.15)
+Time to evaluate epoch 2: 113.6
+Time to train epoch 3: 607.7s
+autocorrelations at epoch 3: step 0: 0.14122223854064941 step 1: 0.0007829474634490907 step 2: 0.001373997307382524 step 3: 0.0668201744556427 
+Time to compute autocorrelations: 47.9s
+correlation penalties: step 0: 0.02707499824464321 step 1: 0.005655460525304079 step 2: 0.007568779401481152 step 3: 0.02707499824464321 
+Time to generate gifs: 13.0s
+Epoch 3 free FID: 46.30 (best: 31.17) clamped FID: 41.67 (best: 29.15)
+Time to evaluate epoch 3: 87.9

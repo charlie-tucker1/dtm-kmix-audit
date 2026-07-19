@@ -1,0 +1,24 @@
+[kmix] loading DTM from model_logging_and_saving/fmnist_dtm4_acp_grid60_f1_4_step_6012_grid_with_adaptive_cp_20260711-125340/model_saving epoch 5
+E0712 14:26:52.934419   81644 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0712 14:26:53.284137   81644 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+[kmix] fixed_hi free    K=  800: FID=  33.01  gen=  34.8s
+[kmix] fixed_hi clamped K=  800: FID=  30.25  gen=  25.9s
+[kmix] fixed_hi free    K=   12: FID= 265.56  gen=   4.8s
+[kmix] fixed_hi clamped K=   12: FID= 263.86  gen=   4.1s
+[kmix] fixed_hi free    K=   25: FID= 243.08  gen=   5.2s
+[kmix] fixed_hi clamped K=   25: FID= 238.75  gen=   4.5s
+[kmix] fixed_hi free    K=   50: FID= 180.50  gen=   5.9s
+[kmix] fixed_hi clamped K=   50: FID= 172.17  gen=   5.4s
+[kmix] fixed_hi free    K=  100: FID=  94.35  gen=   8.3s
+[kmix] fixed_hi clamped K=  100: FID=  82.19  gen=   7.4s
+[kmix] fixed_hi free    K=  200: FID=  45.90  gen=  10.7s
+[kmix] fixed_hi clamped K=  200: FID=  41.11  gen=  10.5s
+[kmix] fixed_hi free    K=  250: FID=  39.42  gen=   9.8s
+[kmix] fixed_hi clamped K=  250: FID=  37.48  gen=   9.0s
+[kmix] fixed_hi free    K=  400: FID=  34.11  gen=  12.8s
+[kmix] fixed_hi clamped K=  400: FID=  31.66  gen=  12.0s
+[kmix] fixed_hi free    K= 1600: FID=  32.71  gen=  39.0s
+[kmix] fixed_hi clamped K= 1600: FID=  30.12  gen=  37.2s
+[kmix] fixed_hi free    K= 3200: FID=  32.46  gen=  74.2s
+[kmix] fixed_hi clamped K= 3200: FID=  29.63  gen=  70.8s
+[kmix] done -> dtm/kmix_frontier_fixedhi.csv

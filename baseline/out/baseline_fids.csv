@@ -1,0 +1,11 @@
+file,n,fid
+ddpm_samples_S10.npy,5120,75.1951258628535
+ddpm_samples_S100.npy,5120,146.63446317211108
+ddpm_samples_S100_cont.npy,5120,150.924235090492
+ddpm_samples_S10_cont.npy,5120,72.37246738025021
+ddpm_samples_S20.npy,5120,78.78309261344748
+ddpm_samples_S20_cont.npy,5120,78.58003659689115
+ddpm_samples_S5.npy,5120,67.91266585189427
+ddpm_samples_S50.npy,5120,99.97104279371163
+ddpm_samples_S50_cont.npy,5120,102.93364084257317
+ddpm_samples_S5_cont.npy,5120,66.91613333531501

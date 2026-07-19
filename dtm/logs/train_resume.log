@@ -1,0 +1,101 @@
+[resume] loaded epoch 5 from model_logging_and_saving/fmnist_dtm4_acp_grid60_f1_4_step_6012_grid_with_adaptive_cp_20260711-125340/model_saving in 12.1s
+Configuration:
+{ 'cp': { 'adaptive_cp': True,
+          'adaptive_threshold': 0.016,
+          'correlation_penalty': (0.0,),
+          'cp_min': 0.001},
+  'data': { 'dataset_name': 'fashion_mnist',
+            'pixel_threshold_for_single_trials': 0.1,
+            'target_classes': (0, 1, 2, 3, 4, 5, 6, 7, 8, 9)},
+  'diffusion_rates': {'image_rate': 0.9, 'label_rate': 0.2},
+  'diffusion_schedule': { 'diffusion_offset': 0.15,
+                          'kind': 'log',
+                          'num_diffusion_steps': 4},
+  'exp': { 'animated_images_per_digit': 2,
+           'compute_autocorr': True,
+           'descriptor': 'fmnist_dtm4_acp_grid60_f1',
+           'drawn_images_per_digit': 4,
+           'generate_gif': True,
+           'graph_seeds': (1, 2, 3, 4),
+           'n_cores': 1,
+           'seed': 1,
+           'steps_per_sample_in_gif': 10},
+  'generation': { 'fid_images_per_digit': 512,
+                  'generation_beta_end': 1.2,
+                  'generation_beta_start': 0.8,
+                  'steps_warmup': 800},
+  'graph': { 'base_graph_manager': 'poisson_binomial_ising_graph_manager',
+             'graph_preset_architecture': 6012,
+             'grayscale_levels': 1,
+             'num_label_spots': 10,
+             'torus': True},
+  'optim': { 'alpha_cosine_decay': 0.2,
+             'b2_adam': 0.999,
+             'momentum': 0.9,
+             'n_epochs_for_lrd': 20,
+             'step_learning_rates': (0.022,)},
+  'sampling': { 'batch_size': 400,
+                'n_samples': 50,
+                'steps_per_sample': 8,
+                'steps_warmup': 400,
+                'training_beta': 1.0},
+  'wd': {'adaptive_wd': False, 'wd_min': 0.001, 'weight_decay': (0.0,)}}
+autocorrelations at epoch 0: step 0: 0.014221398159861565 step 1: 0.014252595603466034 step 2: 0.12995456159114838 step 3: 0.07650795578956604 
+Time to compute autocorrelations: 63.2s
+Downloading: "https://www.dropbox.com/s/xt6zvlvt22dcwck/inception_v3_weights_fid.pickle" to /tmp/jax_fid/inception_v3_weights_fid.pickle
+  0%|          | 0.00/95.6M [00:00<?, ?iB/s]  0%|          | 50.2k/95.6M [00:00<03:19, 478kiB/s]  0%|          | 427k/95.6M [00:00<00:40, 2.37MiB/s]  2%|▏         | 2.33M/95.6M [00:00<00:09, 9.86MiB/s]  7%|▋         | 6.91M/95.6M [00:00<00:03, 23.9MiB/s] 12%|█▏        | 11.5M/95.6M [00:00<00:02, 31.8MiB/s] 17%|█▋        | 16.1M/95.6M [00:00<00:02, 36.7MiB/s] 21%|██▏       | 20.4M/95.6M [00:00<00:01, 38.7MiB/s] 26%|██▌       | 24.9M/95.6M [00:00<00:01, 40.6MiB/s] 31%|███       | 29.5M/95.6M [00:00<00:01, 42.2MiB/s] 36%|███▌      | 34.1M/95.6M [00:01<00:01, 43.4MiB/s] 40%|████      | 38.7M/95.6M [00:01<00:01, 44.3MiB/s] 45%|████▌     | 43.3M/95.6M [00:01<00:01, 44.8MiB/s] 50%|█████     | 47.9M/95.6M [00:01<00:01, 45.2MiB/s] 55%|█████▍    | 52.5M/95.6M [00:01<00:00, 45.4MiB/s] 60%|█████▉    | 57.1M/95.6M [00:01<00:00, 45.2MiB/s] 65%|██████▍   | 61.7M/95.6M [00:01<00:00, 45.4MiB/s] 69%|██████▉   | 66.3M/95.6M [00:01<00:00, 45.6MiB/s] 74%|███████▍  | 70.9M/95.6M [00:01<00:00, 45.4MiB/s] 79%|███████▉  | 75.5M/95.6M [00:01<00:00, 45.6MiB/s] 84%|████████▍ | 80.1M/95.6M [00:02<00:00, 45.7MiB/s] 89%|████████▊ | 84.7M/95.6M [00:02<00:00, 45.4MiB/s] 93%|█████████▎| 89.3M/95.6M [00:02<00:00, 45.6MiB/s] 98%|█████████▊| 93.9M/95.6M [00:02<00:00, 45.8MiB/s]100%|██████████| 95.6M/95.6M [00:02<00:00, 40.7MiB/s]
+Time to generate gifs: 30.5s
+Epoch 0 free FID: 31.98 (best: 31.98) clamped FID: 28.85 (best: 28.85)
+Time to evaluate epoch 0: 187.4
+E0712 11:35:09.946540    9611 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+Time to train epoch 1: 515.9s
+autocorrelations at epoch 1: step 0: 0.03884722664952278 step 1: 0.06403626501560211 step 2: 0.1747417002916336 step 3: 0.06920080631971359 
+Time to compute autocorrelations: 47.7s
+correlation penalties: step 0: 0.001500000013038516 step 1: 0.001500000013038516 step 2: 0.001500000013038516 step 3: 0.0 
+Time to generate gifs: 12.9s
+Epoch 1 free FID: 35.27 (best: 31.98) clamped FID: 29.75 (best: 28.85)
+Time to evaluate epoch 1: 87.4
+Time to train epoch 2: 506.2s
+autocorrelations at epoch 2: step 0: 0.05441688001155853 step 1: 0.1590801477432251 step 2: 0.16577087342739105 step 3: 0.06285001337528229 
+Time to compute autocorrelations: 47.4s
+correlation penalties: step 0: 0.0022499999031424522 step 1: 0.0022499999031424522 step 2: 0.0014250000240281224 step 3: 0.0 
+Time to generate gifs: 12.9s
+Epoch 2 free FID: 33.00 (best: 31.98) clamped FID: 28.71 (best: 28.71)
+Time to evaluate epoch 2: 88.7
+Time to train epoch 3: 571.4s
+autocorrelations at epoch 3: step 0: 0.08614496141672134 step 1: 0.2436791956424713 step 2: 0.12335918098688126 step 3: 0.06820651143789291 
+Time to compute autocorrelations: 49.2s
+correlation penalties: step 0: 0.0033749998547136784 step 1: 0.0033749998547136784 step 2: 0.001353750005364418 step 3: 0.001500000013038516 
+Time to generate gifs: 12.9s
+Epoch 3 free FID: 33.38 (best: 31.98) clamped FID: 31.77 (best: 28.71)
+Time to evaluate epoch 3: 111.0
+Time to train epoch 4: 808.7s
+autocorrelations at epoch 4: step 0: 0.1534092128276825 step 1: 0.2624184191226959 step 2: 0.17947103083133698 step 3: 0.08396244049072266 
+Time to compute autocorrelations: 52.7s
+correlation penalties: step 0: 0.005062500014901161 step 1: 0.005062500014901161 step 2: 0.002030625008046627 step 3: 0.0022499999031424522 
+Time to generate gifs: 13.0s
+Epoch 4 free FID: 31.85 (best: 31.85) clamped FID: 29.54 (best: 28.71)
+Time to evaluate epoch 4: 96.2
+Time to train epoch 5: 521.9s
+autocorrelations at epoch 5: step 0: 0.22973327338695526 step 1: 0.2210114300251007 step 2: 0.12967132031917572 step 3: 0.07806225121021271 
+Time to compute autocorrelations: 47.8s
+correlation penalties: step 0: 0.007593750022351742 step 1: 0.004809374921023846 step 2: 0.0019290937343612313 step 3: 0.002137499861419201 
+Time to generate gifs: 12.7s
+Epoch 5 free FID: 30.91 (best: 30.91) clamped FID: 28.87 (best: 28.71)
+Time to evaluate epoch 5: 88.0
+Time to train epoch 6: 505.8s
+autocorrelations at epoch 6: step 0: 0.2559315860271454 step 1: 0.22576014697551727 step 2: 0.1349545121192932 step 3: 0.07255259156227112 
+Time to compute autocorrelations: 47.9s
+correlation penalties: step 0: 0.011390624567866325 step 1: 0.0072140623815357685 step 2: 0.002893640659749508 step 3: 0.0020306247752159834 
+Time to generate gifs: 13.1s
+Epoch 6 free FID: 35.12 (best: 30.91) clamped FID: 30.14 (best: 28.71)
+Time to evaluate epoch 6: 117.1
+Time to train epoch 7: 675.6s
+autocorrelations at epoch 7: step 0: 0.30390629172325134 step 1: 0.18975387513637543 step 2: 0.11989560723304749 step 3: 0.07091275602579117 
+Time to compute autocorrelations: 47.8s
+correlation penalties: step 0: 0.017085935920476913 step 1: 0.0068533592857420444 step 2: 0.002748958533629775 step 3: 0.0019290935015305877 
+Time to generate gifs: 13.0s
+Epoch 7 free FID: 36.88 (best: 30.91) clamped FID: 33.07 (best: 28.71)
+Time to evaluate epoch 7: 96.2
+/usr/lib64/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-1b0uvg58'}
+  warnings.warn(

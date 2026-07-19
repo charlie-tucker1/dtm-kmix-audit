@@ -1,0 +1,50 @@
+params: 0.94M
+epoch   0  loss 0.1785  (12s)
+epoch   1  loss 0.0732  (23s)
+epoch   2  loss 0.0537  (35s)
+epoch   3  loss 0.0462  (46s)
+epoch   4  loss 0.0417  (58s)
+epoch   5  loss 0.0382  (69s)
+epoch   6  loss 0.0368  (81s)
+epoch   7  loss 0.0352  (92s)
+epoch   8  loss 0.0334  (104s)
+epoch   9  loss 0.0326  (115s)
+epoch  10  loss 0.0317  (127s)
+epoch  11  loss 0.0311  (138s)
+epoch  12  loss 0.0303  (150s)
+epoch  13  loss 0.0298  (161s)
+epoch  14  loss 0.0293  (173s)
+epoch  15  loss 0.0288  (184s)
+epoch  16  loss 0.0285  (196s)
+epoch  17  loss 0.0280  (207s)
+epoch  18  loss 0.0280  (219s)
+epoch  19  loss 0.0273  (230s)
+epoch  20  loss 0.0271  (242s)
+epoch  21  loss 0.0268  (253s)
+epoch  22  loss 0.0269  (265s)
+epoch  23  loss 0.0266  (276s)
+epoch  24  loss 0.0263  (288s)
+epoch  25  loss 0.0263  (299s)
+epoch  26  loss 0.0259  (311s)
+epoch  27  loss 0.0260  (322s)
+epoch  28  loss 0.0258  (334s)
+epoch  29  loss 0.0256  (345s)
+saved baseline/out/tiny_ddpm.pt
+S=   5: 5120 imgs in 1.7s
+S=  10: 5120 imgs in 3.4s
+S=  20: 5120 imgs in 6.8s
+S=  50: 5120 imgs in 16.9s
+S= 100: 5120 imgs in 33.7s
+E0712 15:23:48.278052   96835 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+ddpm_samples_S10.npy                     n=5120  FID=79.50
+ddpm_samples_S100.npy                    n=5120  FID=169.83
+ddpm_samples_S100_cont.npy               n=5120  FID=172.40
+ddpm_samples_S10_cont.npy                n=5120  FID=72.47
+ddpm_samples_S20.npy                     n=5120  FID=85.45
+ddpm_samples_S20_cont.npy                n=5120  FID=84.33
+ddpm_samples_S5.npy                      n=5120  FID=73.59
+ddpm_samples_S50.npy                     n=5120  FID=115.99
+ddpm_samples_S50_cont.npy                n=5120  FID=118.27
+ddpm_samples_S5_cont.npy                 n=5120  FID=69.30
+-> baseline/out/baseline_fids.csv
+[baseline] ALL DONE
